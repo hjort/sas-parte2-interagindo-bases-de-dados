@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library CAD_CLI assigned path=./input.
+NOTE: DATA cad_cli.cadastro_cliente_v2
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote cad_cli.cadastro_cliente_v2 (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=cad_cli.cadastro_cliente_v2
+
+NOTE: PROC CONTENTS completed: 10 observations, 3 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from cad_cli.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables

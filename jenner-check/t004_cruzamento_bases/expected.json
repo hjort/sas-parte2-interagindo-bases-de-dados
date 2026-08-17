@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T15:18:00Z",
+  "_captured_run_id": "r_a3b2b550c3354e5c8a4e655dd87cd75b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table contratos_cpf created.",
+    "NOTE: Wrote cad_cli_cpf_sort (5 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

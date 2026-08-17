@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cruzamento_bases",
+  "source_file": "741-cruzamento-bases-clientes-operacoes.sas",
+  "source_blob_sha": "312fccbdbaa08943437f6635b8f239348362c62f",
+  "source_commit": "9143770a0afcf92af0fb3fe140d8955f447ef40a",
+  "notes": "Counts rentals per client via PROC SQL group-by, derives a numeric CPF_RAIZ key with an INPUT/COMMAX11. informat, dedups with PROC SORT NODUPKEY, then joins client and rental-count tables with a one-to-one DATA step MERGE keyed on CPF_RAIZ (matches SAS's documented merge semantics: character/numeric mismatches on the shared key are an error, so the mock operacoes_201709.CPF was declared numeric to be join-compatible, exactly as the original script's own INPUT(...,COMMAX11.0) usage implies its alura.cadastro_cliente_v3.CPF is numeric-derived). Original reads alura.operacoes_201709 and alura.cadastro_cliente_v3 (external course libnames); substituted 5 clients / 6 rentals inline, including two clients with zero rentals to exercise the left-join 'if a;' branch. Script logic unchanged."
+}

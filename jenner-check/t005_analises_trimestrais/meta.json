@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_analises_trimestrais",
+  "source_file": "761-gera-analises-trimestrais.sas",
+  "source_blob_sha": "95f758658af09f54fa7dca406290df5800b0b67d",
+  "source_commit": "9143770a0afcf92af0fb3fe140d8955f447ef40a",
+  "notes": "The richest script in the repo: stacks 3 monthly rental tables with PROC SQL UNION ALL and again with a DATA step SET, aggregates valid/invalid contract counts per client with CASE/SUM logic, splits the consolidated table back into 3 monthly tables with a multi-output DATA step (IF/OUTPUT), then defines and calls the %cruza_clientes_jogos macro 3 times (once per month) to left-join each month's stats onto the client roster. Original reads alura.cadastro_cliente_v3 and alura.OPERACOES_201710/11/12 (external course libnames); substituted 3 clients and 7 rental rows across the 3 months (including one repair charge, CUSTO_REPARO=15, to exercise the 'invalid contract' branch of the CASE expression) with matching columns/types. Added trailing PROC PRINT calls (not present upstream) to surface the 4 tables the script builds; no computation logic was changed."
+}

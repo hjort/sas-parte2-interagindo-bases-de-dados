@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_gera_graficos",
+  "source_file": "721-gera-graficos-clientes.sas",
+  "source_blob_sha": "349d4cb25a3b2f0d67506259e544c8aefcd40b97",
+  "source_commit": "9143770a0afcf92af0fb3fe140d8955f447ef40a",
+  "notes": "Builds an Estado (state) category from the CEP prefix via PROC FORMAT + PUT, computes Idade the same way as 711, then runs PROC FREQ, two PROC SGPLOT charts (bar + histogram), and PROC UNIVARIATE with a histogram. Original reads alura.CADASTRO_CLIENTE_V2 (external course libname); substituted a 15-row inline dataset with matching CEP/Nascimento columns, values chosen to land across all of the PROC FORMAT's state ranges (Grande SP, Interior SP, Rio de Janeiro, Minas Gerais, Parana, Demais Estados). Script logic unchanged."
+}
