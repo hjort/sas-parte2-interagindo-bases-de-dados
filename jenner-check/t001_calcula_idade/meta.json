@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_calcula_idade",
+  "source_file": "711-calcula-idade-clientes.sas",
+  "source_blob_sha": "1f156fce7a15f1b417df07165775c649739cd0d3",
+  "source_commit": "9143770a0afcf92af0fb3fe140d8955f447ef40a",
+  "notes": "Computes client age from a birthdate string via intck('YEAR', input(...,YYMMDD10.), ...). Original reads alura.cadastro_cliente_v2 (external course libname); substituted a 10-row inline dataset with matching columns (CPF, Nascimento, CEP). Script logic (PROC CONTENTS, DATA step age calc, PROC PRINT) unchanged."
+}

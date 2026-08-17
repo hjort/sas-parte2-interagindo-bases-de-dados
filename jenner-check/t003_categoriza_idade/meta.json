@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_categoriza_idade",
+  "source_file": "731-categoriza-variavel-idade.sas",
+  "source_blob_sha": "c8ffb85fdc2a85187a5ed24b5f3f0db7822c095c",
+  "source_commit": "9143770a0afcf92af0fb3fe140d8955f447ef40a",
+  "notes": "Splits Idade into 5 rank-based groups (PROC RANK), then summarizes each group with PROC FREQ, PROC SORT, PROC SUMMARY, and an equivalent PROC SQL aggregate. Original reads alura.cadastro_cliente_v3 (external course libname, itself the output of 721); substituted a 15-row inline Idade-only dataset. Kept the commented-out PROC UNIVARIATE/MEANS block out (matches upstream, which also left it commented) and added two trailing PROC PRINT calls (not present upstream) purely so the bundle's captured run shows the SUMMARY and SQL results side by side; no computation logic was changed."
+}

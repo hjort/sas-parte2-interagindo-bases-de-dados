@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T15:22:00Z",
+  "_captured_run_id": "r_a64bf3e10a5d4acb92a6158d89f52d23",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table operacoes_2017T4 created.",
+    "NOTE: Multi-output DATA step splits stream into: operacoes_201710_consolidada operacoes_201711_consolidada operacoes_201712_consolidada",
+    "NOTE: Table CADASTRO_CLIENTE_JOGOS_201710 created.",
+    "NOTE: Table CADASTRO_CLIENTE_JOGOS_201711 created.",
+    "NOTE: Table CADASTRO_CLIENTE_JOGOS_201712 created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
